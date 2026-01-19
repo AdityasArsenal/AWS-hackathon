@@ -1,0 +1,38 @@
+{
+  "character_voice_mapping": {
+    "Narrator": {
+      "voice_id": "Matthew",
+      "engine": "neural",
+      "description": "Dark, serious male voice"
+    },
+    "jjjj": {
+      "voice_id": "Joanna",
+      "engine": "neural", 
+      "description": "Sultry female voice"
+    },
+    "Snowball": {
+      "voice_id": "Brian",
+      "engine": "neural",
+      "description": "Heroic male voice"
+    },
+    "Max": {
+      "voice_id": "Amy",
+      "engine": "neural",
+      "description": "Strong female voice"
+    },
+    "john": {
+      "voice_id": "Justin",
+      "engine": "standard",
+      "description": "Manic male voice"
+    },
+    "ggggg": {
+      "voice_id": "Emma",
+      "engine": "neural",
+      "description": "Clear narrative voice"
+    }
+  },
+  "default_voice": {
+    "voice_id": "Matthew",
+    "engine": "neural"
+  }
+}

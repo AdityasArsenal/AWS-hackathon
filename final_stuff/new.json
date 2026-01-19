@@ -1,0 +1,1544 @@
+{
+  "source": {
+    "bucket": "input-comic-images",
+    "prefix": "cdc_7-9/"
+  },
+  "pages": [
+    {
+      "page_id": "cdc_7-9/page_1.jpg",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "continues_previous_scene": false,
+          "scene_narration": "A dimly lit basement with exposed brick walls and wooden stairs. A single hanging bulb casts harsh shadows. The atmosphere is tense and preparatory, as two figures descend the stairs into the underground space.",
+          "scene_expression": "unknown",
+          "characters": [
+            {
+              "speaker_id": "spk_1",
+              "name": "Narrator",
+              "gender": "unknown",
+              "appearance": "N/A",
+              "default_facial_expression": "N/A"
+            },
+            {
+              "speaker_id": "spk_2",
+              "name": "john",
+              "gender": "male",
+              "appearance": "Young man with dark hair, wearing a grey t-shirt with a graphic design. Clean-cut appearance, earnest expression.",
+              "default_facial_expression": "focused"
+            },
+            {
+              "speaker_id": "spk_3",
+              "name": "max",
+              "gender": "male",
+              "appearance": "Light-colored dog with floppy ears, medium-sized, attentive and loyal demeanor.",
+              "default_facial_expression": "alert"
+            }
+          ],
+          "sequence": [
+            {
+              "row_type": "scene_narration",
+              "text": "A dimly lit basement with exposed brick walls and wooden stairs. A single hanging bulb casts harsh shadows. The atmosphere is tense and preparatory, as two figures descend the stairs into the underground space.",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "A pair descends the basement stairs, their footsteps echoing in the confined space.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Next, the pair go down to the basement.",
+              "bubble_type": "caption",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john holds up an old radio, a nostalgic smile crossing his face as he examines it under the hanging light bulb.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Man I forgot I had this. It used to be my dad's.",
+              "bubble_type": "speech",
+              "expression": "happy"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "He was always listening to the weather report when storms came through. Guess we'll add it to the supplies!",
+              "bubble_type": "speech",
+              "expression": "happy"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john stands in the doorway holding a cardboard box, max the dog sitting attentively beside him.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Well it looks like we've got almost everything, john... water, food, radio, flashlight...",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "A hand holds a detailed supply checklist, pen poised to mark items off.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Oh yeah, max. I guess I need to add some of your stuff too.",
+              "bubble_type": "speech",
+              "expression": "happy"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "max sniffs at a box labeled 'Dog Food' on the floor.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "SFX",
+              "speaker_id": "sfx_1",
+              "character_name": "SFX_Character",
+              "name": "Dog",
+              "appearance": "Light-colored dog with floppy ears",
+              "interjection": "Urrrufffff!",
+              "sound_file": "barking-dog-cute-sound-463192.mp3",
+              "note": "Dog vocalization"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john organizes boxes labeled 'Dad's Dog' and 'Dog', placing a teddy bear and other supplies into them with a gentle smile.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_id": "cdc_7-9/page_2.jpg",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "continues_previous_scene": true,
+          "scene_narration": "john's living room is dimly lit by the glow of a television screen. The room is cozy and lived-in, with a couch, coffee table, and various supplies scattered about. The atmosphere is tense and watchful as night has fallen outside.",
+          "scene_expression": "unknown",
+          "characters": [
+            {
+              "speaker_id": "spk_1",
+              "name": "Narrator",
+              "gender": "unknown",
+              "appearance": "N/A",
+              "default_facial_expression": "N/A"
+            },
+            {
+              "speaker_id": "spk_2",
+              "name": "john",
+              "gender": "male",
+              "appearance": "A young man with short dark hair wearing a light-colored t-shirt",
+              "default_facial_expression": "concerned"
+            },
+            {
+              "speaker_id": "spk_3",
+              "name": "max",
+              "gender": "male",
+              "appearance": "A large, shaggy dog with light-colored fur",
+              "default_facial_expression": "alert"
+            }
+          ],
+          "sequence": [
+            {
+              "row_type": "scene_narration",
+              "text": "john's living room is dimly lit by the glow of a television screen. The room is cozy and lived-in, with a couch, coffee table, and various supplies scattered about. The atmosphere is tense and watchful as night has fallen outside.",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "A close-up shows the emergency supplies on the coffee table: a flashlight, bottled water, a radio, a bag of potato chips, and other essentials.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Well that should do it...",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john reclines on the couch with max lying beside him. He reaches for the remote control, his expression relaxed but watchful.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Let's see if there have been any new developments.",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "The television screen shows a news broadcast. The headline reads 'Savannah Action News' with live camera footage of zombies swarming city streets. The chyron at the bottom reads 'Zombies swarming city's streets' and 'LIVE ACTION CAMERA'.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Wow, john... looks like they're everywhere!",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john and max both turn their heads sharply, their eyes wide with alarm.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Huh?",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "SFX",
+              "speaker_id": "sfx_1",
+              "character_name": "SFX_Character",
+              "name": "Dog",
+              "appearance": "A large, shaggy dog with light-colored fur",
+              "interjection": "Huh?",
+              "sound_file": "barking-dog-cute-sound-463192.mp3",
+              "note": "max reacts to a sound"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "A loud thump echoes through the house.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "SFX: THUMP!",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john stands in silhouette, speaking to someone off-panel. His posture is tense.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "Maybe we should take a break from the horror movies john, I'm acting like Julie, jumping at every little noise.",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "max's face fills the panel, his teeth bared in a fierce snarl, drool dripping from his jaws. His eyes are wide with aggression and fear.",
+              "bubble_type": "narration",
+              "expression": "angry"
+            },
+            {
+              "row_type": "SFX",
+              "speaker_id": "sfx_2",
+              "character_name": "SFX_Character",
+              "name": "Dog",
+              "appearance": "A large, shaggy dog with light-colored fur, snarling aggressively",
+              "interjection": "RRREEEOOOOOWWWRRR! GRRRRR...",
+              "sound_file": "old-dog-howling-390287.mp3",
+              "note": "max growls and howls aggressively"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "What in the... ?!",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_id": "cdc_7-9/page_3.jpg",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "continues_previous_scene": true,
+          "scene_narration": "Inside john's home, the atmosphere is tense and unsettling. The interior is dimly lit with cool blue tones. The house is quiet except for the sounds of animals and shuffling from outside. It's nighttime, and the mood is anxious and foreboding.",
+          "scene_expression": "whisper",
+          "characters": [
+            {
+              "speaker_id": "spk_1",
+              "name": "Narrator",
+              "gender": "unknown",
+              "appearance": "N/A",
+              "default_facial_expression": "N/A"
+            },
+            {
+              "speaker_id": "spk_2",
+              "name": "john",
+              "gender": "male",
+              "appearance": "Young man with short brown hair, green eyes, wearing a light blue shirt",
+              "default_facial_expression": "concerned"
+            },
+            {
+              "speaker_id": "spk_3",
+              "name": "max",
+              "gender": "male",
+              "appearance": "White and brown dog with floppy ears",
+              "default_facial_expression": "alert"
+            },
+            {
+              "speaker_id": "spk_4",
+              "name": "Snowball",
+              "gender": "female",
+              "appearance": "White cat with gray markings",
+              "default_facial_expression": "frightened"
+            },
+            {
+              "speaker_id": "spk_5",
+              "name": "Mrs. Clements",
+              "gender": "female",
+              "appearance": "Elderly woman with gray curly hair, appearing as a zombie with pale skin and dark eyes",
+              "default_facial_expression": "blank"
+            }
+          ],
+          "sequence": [
+            {
+              "row_type": "scene_narration",
+              "text": "Inside john's home, the atmosphere is tense and unsettling. The interior is dimly lit with cool blue tones. The house is quiet except for the sounds of animals and shuffling from outside. It's nighttime, and the mood is anxious and foreboding.",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john looks toward the door, his expression curious but cautious.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "LET'S SEE WHAT ALL THE RACKET IS ABOUT.",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "Snowball the white cat is running frantically through the doorway, her eyes wide with terror.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "SFX",
+              "speaker_id": "sfx_1",
+              "character_name": "SFX_Character",
+              "name": "Cat",
+              "appearance": "White cat with gray markings, running in panic",
+              "interjection": "Meow!",
+              "sound_file": "cat-meow-fx-461188.mp3"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_4",
+              "character_name": "Snowball",
+              "gender": "female",
+              "dialogue": "MEOOOWWWWRC!!!",
+              "bubble_type": "speech",
+              "expression": "angry"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john reaches down toward Snowball, his face showing concern.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "SNOWBALL, WHAT ARE YOU DOING?",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "A striped tabby cat is perched on a high shelf, hissing and spitting with its fur standing on end. Its eyes are wild with fear.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "SFX",
+              "speaker_id": "sfx_2",
+              "character_name": "SFX_Character",
+              "name": "Cat",
+              "appearance": "Striped tabby cat on shelf, fur standing on end",
+              "interjection": "Hiss!",
+              "sound_file": "angry-cat-hissing-and-growling-331460.mp3"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "The tabby cat continues to hiss aggressively.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "PPFFT!",
+              "bubble_type": "narration",
+              "expression": "angry"
+            },
+            {
+              "row_type": "SFX",
+              "speaker_id": "sfx_3",
+              "character_name": "SFX_Character",
+              "name": "Cat",
+              "appearance": "Striped tabby cat, still hissing",
+              "interjection": "Hiss!",
+              "sound_file": "very-angry-cat-101289.mp3"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "PRRRRRRP!",
+              "bubble_type": "narration",
+              "expression": "angry"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john's face is shown in close-up. His expression is serious and slightly worried.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "DID MRS. CLEMENTS LET YOU OUT AGAIN? YOU KNOW YOU'RE NOT SUPPOSED TO RUN OFF LIKE THAT.",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "max's face fills the panel, his teeth bared in a fierce snarl, drool dripping from his jaws. His eyes are wide with aggression.",
+              "bubble_type": "narration",
+              "expression": "angry"
+            },
+            {
+              "row_type": "SFX",
+              "speaker_id": "sfx_4",
+              "character_name": "SFX_Character",
+              "name": "Dog",
+              "appearance": "White and brown dog with floppy ears, snarling aggressively",
+              "interjection": "Grrr!",
+              "sound_file": "barking-dog-cute-sound-463192.mp3"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_3",
+              "character_name": "max",
+              "gender": "male",
+              "dialogue": "RRR!",
+              "bubble_type": "speech",
+              "expression": "angry"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john's expression shifts to firm and commanding.",
+              "bubble_type": "narration",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "john, LEAVE SNOWBALL ALONE!",
+              "bubble_type": "speech",
+              "expression": "angry"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "The front door is shown from inside. Through the window, a dark silhouette can be seen outside.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "JUST THEN THE DULL SOUND OF SHUFFLING AND MOANING CAN BE HEARD FROM OUTSIDE.",
+              "bubble_type": "caption",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john stands at the door, his posture uncertain.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "NOW WHAT?",
+              "bubble_type": "speech",
+              "expression": "unknown"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "An exterior shot shows the house at night. The building is dark with an eerie green glow surrounding it.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "SFX: UUUURRRRR!",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "john opens the door slightly, peering out. His eyes are wide with apprehension.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "HELLO... ?",
+              "bubble_type": "speech",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_1",
+              "character_name": "Narrator",
+              "gender": "unknown",
+              "dialogue": "Mrs. Clements stands in the doorway. She is now a zombie, her skin pale and decaying, her eyes dark and lifeless, her mouth hanging open. An eerie green glow surrounds her.",
+              "bubble_type": "narration",
+              "expression": "whisper"
+            },
+            {
+              "row_type": "character_turn",
+              "speaker_id": "spk_2",
+              "character_name": "john",
+              "gender": "male",
+              "dialogue": "UH... MRS. CLEMENTS... ?",
+              "bubble_type": "speech",
+              "expression": "whisper"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 1,
+      "row_type": "scene_narration",
+      "environment": "",
+      "raw": {
+        "row_type": "scene_narration",
+        "text": "A dimly lit basement with exposed brick walls and wooden stairs. A single hanging bulb casts harsh shadows. The atmosphere is tense and preparatory, as two figures descend the stairs into the underground space.",
+        "expression": "unknown"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 2,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "A pair descends the basement stairs, their footsteps echoing in the confined space.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 3,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Next, the pair go down to the basement.",
+      "bubble_type": "caption"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 4,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john holds up an old radio, a nostalgic smile crossing his face as he examines it under the hanging light bulb.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 5,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Man I forgot I had this. It used to be my dad's.",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 6,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "He was always listening to the weather report when storms came through. Guess we'll add it to the supplies!",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 7,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john stands in the doorway holding a cardboard box, max the dog sitting attentively beside him.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 8,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Well it looks like we've got almost everything, john... water, food, radio, flashlight...",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 9,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "A hand holds a detailed supply checklist, pen poised to mark items off.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 10,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Oh yeah, max. I guess I need to add some of your stuff too.",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 11,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "max sniffs at a box labeled 'Dog Food' on the floor.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 12,
+      "row_type": "SFX",
+      "environment": "",
+      "raw": {
+        "row_type": "SFX",
+        "speaker_id": "sfx_1",
+        "character_name": "SFX_Character",
+        "name": "Dog",
+        "appearance": "Light-colored dog with floppy ears",
+        "interjection": "Urrrufffff!",
+        "sound_file": "barking-dog-cute-sound-463192.mp3",
+        "note": "Dog vocalization"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_1.jpg",
+      "scene_number": 1,
+      "row_index": 13,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john organizes boxes labeled 'Dad's Dog' and 'Dog', placing a teddy bear and other supplies into them with a gentle smile.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 1,
+      "row_type": "scene_narration",
+      "environment": "",
+      "raw": {
+        "row_type": "scene_narration",
+        "text": "john's living room is dimly lit by the glow of a television screen. The room is cozy and lived-in, with a couch, coffee table, and various supplies scattered about. The atmosphere is tense and watchful as night has fallen outside.",
+        "expression": "unknown"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 2,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "A close-up shows the emergency supplies on the coffee table: a flashlight, bottled water, a radio, a bag of potato chips, and other essentials.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 3,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Well that should do it...",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 4,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john reclines on the couch with max lying beside him. He reaches for the remote control, his expression relaxed but watchful.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 5,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Let's see if there have been any new developments.",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 6,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "The television screen shows a news broadcast. The headline reads 'Savannah Action News' with live camera footage of zombies swarming city streets. The chyron at the bottom reads 'Zombies swarming city's streets' and 'LIVE ACTION CAMERA'.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 7,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Wow, john... looks like they're everywhere!",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 8,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john and max both turn their heads sharply, their eyes wide with alarm.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 9,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Huh?",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 10,
+      "row_type": "SFX",
+      "environment": "",
+      "raw": {
+        "row_type": "SFX",
+        "speaker_id": "sfx_1",
+        "character_name": "SFX_Character",
+        "name": "Dog",
+        "appearance": "A large, shaggy dog with light-colored fur",
+        "interjection": "Huh?",
+        "sound_file": "barking-dog-cute-sound-463192.mp3",
+        "note": "max reacts to a sound"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 11,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "A loud thump echoes through the house.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 12,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "SFX: THUMP!",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 13,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john stands in silhouette, speaking to someone off-panel. His posture is tense.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 14,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Maybe we should take a break from the horror movies john, I'm acting like Julie, jumping at every little noise.",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 15,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "max's face fills the panel, his teeth bared in a fierce snarl, drool dripping from his jaws. His eyes are wide with aggression and fear.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 16,
+      "row_type": "SFX",
+      "environment": "",
+      "raw": {
+        "row_type": "SFX",
+        "speaker_id": "sfx_2",
+        "character_name": "SFX_Character",
+        "name": "Dog",
+        "appearance": "A large, shaggy dog with light-colored fur, snarling aggressively",
+        "interjection": "RRREEEOOOOOWWWRRR! GRRRRR...",
+        "sound_file": "old-dog-howling-390287.mp3",
+        "note": "max growls and howls aggressively"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_2.jpg",
+      "scene_number": 1,
+      "row_index": 17,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "What in the... ?!",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 1,
+      "row_type": "scene_narration",
+      "environment": "",
+      "raw": {
+        "row_type": "scene_narration",
+        "text": "Inside john's home, the atmosphere is tense and unsettling. The interior is dimly lit with cool blue tones. The house is quiet except for the sounds of animals and shuffling from outside. It's nighttime, and the mood is anxious and foreboding.",
+        "expression": "whisper"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 2,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john looks toward the door, his expression curious but cautious.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 3,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "LET'S SEE WHAT ALL THE RACKET IS ABOUT.",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 4,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Snowball the white cat is running frantically through the doorway, her eyes wide with terror.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 5,
+      "row_type": "SFX",
+      "environment": "",
+      "raw": {
+        "row_type": "SFX",
+        "speaker_id": "sfx_1",
+        "character_name": "SFX_Character",
+        "name": "Cat",
+        "appearance": "White cat with gray markings, running in panic",
+        "interjection": "Meow!",
+        "sound_file": "cat-meow-fx-461188.mp3"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 6,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_4",
+      "character_name": "Snowball",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "MEOOOWWWWRC!!!",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 7,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john reaches down toward Snowball, his face showing concern.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 8,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "SNOWBALL, WHAT ARE YOU DOING?",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 9,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "A striped tabby cat is perched on a high shelf, hissing and spitting with its fur standing on end. Its eyes are wild with fear.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 10,
+      "row_type": "SFX",
+      "environment": "",
+      "raw": {
+        "row_type": "SFX",
+        "speaker_id": "sfx_2",
+        "character_name": "SFX_Character",
+        "name": "Cat",
+        "appearance": "Striped tabby cat on shelf, fur standing on end",
+        "interjection": "Hiss!",
+        "sound_file": "angry-cat-hissing-and-growling-331460.mp3"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 11,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "The tabby cat continues to hiss aggressively.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 12,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "PPFFT!",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 13,
+      "row_type": "SFX",
+      "environment": "",
+      "raw": {
+        "row_type": "SFX",
+        "speaker_id": "sfx_3",
+        "character_name": "SFX_Character",
+        "name": "Cat",
+        "appearance": "Striped tabby cat, still hissing",
+        "interjection": "Hiss!",
+        "sound_file": "very-angry-cat-101289.mp3"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 14,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "PRRRRRRP!",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 15,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john's face is shown in close-up. His expression is serious and slightly worried.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 16,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "DID MRS. CLEMENTS LET YOU OUT AGAIN? YOU KNOW YOU'RE NOT SUPPOSED TO RUN OFF LIKE THAT.",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 17,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "max's face fills the panel, his teeth bared in a fierce snarl, drool dripping from his jaws. His eyes are wide with aggression.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 18,
+      "row_type": "SFX",
+      "environment": "",
+      "raw": {
+        "row_type": "SFX",
+        "speaker_id": "sfx_4",
+        "character_name": "SFX_Character",
+        "name": "Dog",
+        "appearance": "White and brown dog with floppy ears, snarling aggressively",
+        "interjection": "Grrr!",
+        "sound_file": "barking-dog-cute-sound-463192.mp3"
+      }
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 19,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_3",
+      "character_name": "max",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "RRR!",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 20,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john's expression shifts to firm and commanding.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 21,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john, LEAVE SNOWBALL ALONE!",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 22,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "The front door is shown from inside. Through the window, a dark silhouette can be seen outside.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 23,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "JUST THEN THE DULL SOUND OF SHUFFLING AND MOANING CAN BE HEARD FROM OUTSIDE.",
+      "bubble_type": "caption"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 24,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john stands at the door, his posture uncertain.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 25,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "NOW WHAT?",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 26,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "An exterior shot shows the house at night. The building is dark with an eerie green glow surrounding it.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 27,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "SFX: UUUURRRRR!",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 28,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "john opens the door slightly, peering out. His eyes are wide with apprehension.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 29,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "HELLO... ?",
+      "bubble_type": "speech"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 30,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_1",
+      "character_name": "Narrator",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "Mrs. Clements stands in the doorway. She is now a zombie, her skin pale and decaying, her eyes dark and lifeless, her mouth hanging open. An eerie green glow surrounds her.",
+      "bubble_type": "narration"
+    },
+    {
+      "page_key": "cdc_7-9/page_3.jpg",
+      "scene_number": 1,
+      "row_index": 31,
+      "row_type": "character_turn",
+      "environment": "",
+      "speaker_id": "spk_2",
+      "character_name": "john",
+      "appearance": "",
+      "facial_expression": "",
+      "emotion": "",
+      "dialogue": "UH... MRS. CLEMENTS... ?",
+      "bubble_type": "speech"
+    }
+  ],
+  "global_speakers": {
+    "narrator": "spk_1",
+    "john": "spk_2",
+    "max": "spk_3",
+    "snowball": "spk_4",
+    "mrs. clements": "spk_5"
+  }
+}

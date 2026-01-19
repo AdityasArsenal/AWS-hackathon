@@ -1,0 +1,38 @@
+{
+  "character_voice_mapping": {
+    "batman": {
+      "voice_id": "Matthew",
+      "engine": "neural",
+      "description": "Dark, serious male voice"
+    },
+    "catwoman": {
+      "voice_id": "Joanna",
+      "engine": "neural", 
+      "description": "Sultry female voice"
+    },
+    "superman": {
+      "voice_id": "Brian",
+      "engine": "neural",
+      "description": "Heroic male voice"
+    },
+    "scene": {
+      "voice_id": "Amy",
+      "engine": "neural",
+      "description": "Strong female voice"
+    },
+    "joker": {
+      "voice_id": "Justin",
+      "engine": "standard",
+      "description": "Manic male voice"
+    },
+    "narrator": {
+      "voice_id": "Emma",
+      "engine": "neural",
+      "description": "Clear narrative voice"
+    }
+  },
+  "default_voice": {
+    "voice_id": "Joanna",
+    "engine": "neural"
+  }
+}

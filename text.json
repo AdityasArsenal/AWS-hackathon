@@ -1,0 +1,62 @@
+[
+  {
+    "scene": "gotham night",
+    "dialogs": [
+      {
+        "character": "scene",
+        "dialog": "A dark and uneasy silence hangs over Gotham as danger lurks in every shadow.",
+        "expression": "whisper"
+      },
+      {
+        "character": "batman",
+        "dialog": "The city is broken, but I will keep fighting, no matter the cost.",
+        "expression": "angry"
+      },
+      {
+        "character": "catwoman",
+        "dialog": "You act like the whole city depends on you, but maybe you just like the pain.",
+        "expression": "sad"
+      }
+    ]
+  },
+  {
+    "scene": "rooftop confrontation",
+    "dialogs": [
+      {
+        "character": "joker",
+        "dialog": "Hahaha! Why so serious, Bats? This city needs chaos, and I am very happy to provide it!",
+        "expression": "happy"
+      },
+      {
+        "character": "batman",
+        "dialog": "This ends tonight. I won't let you hurt anyone else.",
+        "expression": "angry"
+      },
+      {
+        "character": "catwoman",
+        "dialog": "Both of you never learn, do you?",
+        "expression": "whisper"
+      }
+    ]
+  },
+  {
+    "scene": "battle aftermath",
+    "dialogs": [
+      {
+        "character": "superman",
+        "dialog": "You are never alone in this fight, Batman. Hope still lives here.",
+        "expression": "happy"
+      },
+      {
+        "character": "batman",
+        "dialog": "Maybe... maybe you’re right. For once, I want to believe that.",
+        "expression": "sad"
+      },
+      {
+        "character": "narrator",
+        "dialog": "And so, Gotham survives another night, held together by fragile hope and broken heroes.",
+        "expression": "neutral"
+      }
+    ]
+  }
+]
